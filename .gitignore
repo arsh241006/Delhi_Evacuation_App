@@ -1,0 +1,16 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Streamlit cache
+.cache/
+cache/
+
+# Large graph files
+data/*.graphml
+
+# OS files
+.DS_Store
+Thumbs.db
+
